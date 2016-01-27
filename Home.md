@@ -10,4 +10,4 @@ The aim of this project is a bit more modest in goal, while no less taxing to de
 
 ## What will this include?
 
-The first and foremost goal will be to create all the relevant entities into the data module, and importing all the relevant sound assets and place them into sanitized directories. The more technical requirements will be discussed in the Low-level Design page.
+The first and foremost goal will be to create all the relevant entities into the data module, and importing all the relevant sound assets and place them into sanitized directories. The more technical requirements will be discussed in the [[Low-level Design|Low-level-Design]] page.
