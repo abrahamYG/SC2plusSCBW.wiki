@@ -1,4 +1,4 @@
-Welcome to the SC2toSCBW!
+Welcome to the SC2plusSCBW!
 
 This project aims to add the traditional StarCraft: BroodWar units, heroes and structures into StarCraft 2.
 
