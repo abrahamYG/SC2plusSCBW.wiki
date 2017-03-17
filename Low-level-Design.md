@@ -23,7 +23,7 @@ With the exception of Validators (only somewhat) and RequirementNodes, all entit
  * **Editor Prefix:** (SCBW) -
  * **Full Name displayed on the Editor:** (SCBW) - Gateway_What
 * **Zealot Portrait (Sound)**
- * **ID:**ZealotSCBWPortrait
+ * **ID:** ZealotSCBWPortrait
  * **Display Name:** Zealot
  * **Editor Prefix:** Portrait -
  * **Editor Suffix:** - (SCBW)
