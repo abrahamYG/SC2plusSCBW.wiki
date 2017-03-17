@@ -13,23 +13,23 @@ With the exception of Validators (only somewhat) and RequirementNodes, all entit
 
 ### Examples:
 * **Gateway (Unit)**
- * **ID:** GatewaySCBW
- * **Display Name:** Gateway
- * **Editor Prefix:** (SCBW) -
- * **Full Name displayed on the Editor:** (SCBW) - Gateway
+  * **ID:** GatewaySCBW
+  * **Display Name:** Gateway
+  * **Editor Prefix:** (SCBW) -
+  * **Full Name displayed on the Editor:** (SCBW) - Gateway
 * **Gateway "What" Unit Response (Sound)**
- * **ID:** GatewaySCBW_What
- * **Display Name:** Gateway_What
- * **Editor Prefix:** (SCBW) -
- * **Full Name displayed on the Editor:** (SCBW) - Gateway_What
-* **Zealot Portrait (Sound)**
- * **ID:** ZealotSCBWPortrait
- * **Display Name:** Zealot
- * **Editor Prefix:** Portrait -
- * **Editor Suffix:** - (SCBW)
- * **Full Name displayed on the Editor:** Portrait - Zealot - (SCBW)
+  * **ID:** GatewaySCBW_What
+  * **Display Name:** Gateway_What
+  * **Editor Prefix:** (SCBW) -
+  * **Full Name displayed on the Editor:** (SCBW) - Gateway_What
+* **Zealot Portrait (Portrait Model)**
+  * **ID:** ZealotSCBWPortrait
+  * **Display Name:** Zealot
+  * **Editor Prefix:** Portrait -
+  * **Editor Suffix:** - (SCBW)
+  * **Full Name displayed on the Editor:** Portrait - Zealot - (SCBW)
 * **Zealot Leg Enhancements (Upgrade)**
- * **ID:** ZealotSCBWLegEnhancements
- * **Display Name:** Leg Enhancements
- * **Editor Prefix:** (SCBW) - Zealot -
- * **Full Name displayed on the Editor:** (SCBW) - Zealot - Leg Enhancements
+  * **ID:** ZealotSCBWLegEnhancements
+  * **Display Name:** Leg Enhancements
+  * **Editor Prefix:** (SCBW) - Zealot -
+  * **Full Name displayed on the Editor:** (SCBW) - Zealot - Leg Enhancements
