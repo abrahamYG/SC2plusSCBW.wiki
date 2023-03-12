@@ -1,3 +1,7 @@
+# Preface!
+
+It should be noted that this document was originally written before several advancements in the Data Editor were made. This will be rewritten to accomodate several design changes 
+
 ## Size classifications
 Units in StarCraft: BroodWar had a size classification taken into account for damage reduction. These have been adapted to the StarCraft 2 attribute classification. Here is a small conversion table:
 
